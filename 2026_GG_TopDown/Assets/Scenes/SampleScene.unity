@@ -41767,7 +41767,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b615453bc746b3e4fa13f68d5b9b0946, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  moveSpeed: 2
+  moveSpeed: 2.8
   chaseRange: 5
   player: {fileID: 741030406}
   dialogueBox: {fileID: 875250369}

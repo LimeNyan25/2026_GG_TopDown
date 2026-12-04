@@ -45,6 +45,7 @@ public class Door : MonoBehaviour
 
         if (inventory.keys >= needKeys)
         {
+            inventory.UseKey(needKeys);
             // [추가] 다음 씬 이름이 입력되어 있다면 씬 이동
             if (!string.IsNullOrEmpty(nextSceneName))
             {
