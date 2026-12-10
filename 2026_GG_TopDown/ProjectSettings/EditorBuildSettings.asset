@@ -32,6 +32,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/3.unity
     guid: 43a34bf9af468e5419060b11917d4580
+  - enabled: 1
+    path: Assets/Scenes/CutScenes2.unity
+    guid: a4d61740e9e05114b85d606e131636d4
+  - enabled: 1
+    path: Assets/Scenes/Prolog.unity
+    guid: dbbc29cb2059b3a449f14b881ad83510
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

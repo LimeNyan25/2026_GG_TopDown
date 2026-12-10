@@ -1,0 +1,885 @@
+fileFormatVersion: 2
+guid: ad2d6aba1c3125b4a9d282b6a23461b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1731233477802622841
+    second: game over_0
+  - first:
+      213: 2267507163267704446
+    second: game over_1
+  - first:
+      213: -7476975878773941015
+    second: game over_2
+  - first:
+      213: -7675182779525627148
+    second: game over_3
+  - first:
+      213: 7874733147916171402
+    second: game over_4
+  - first:
+      213: 5989129337478185723
+    second: game over_5
+  - first:
+      213: -8114286232103975417
+    second: game over_6
+  - first:
+      213: 2636544974212521149
+    second: game over_7
+  - first:
+      213: -6909375334638274504
+    second: game over_8
+  - first:
+      213: 4875401981757276558
+    second: game over_9
+  - first:
+      213: -6072750830513089132
+    second: game over_10
+  - first:
+      213: -5869416470815668390
+    second: game over_11
+  - first:
+      213: -4804569180651007849
+    second: game over_12
+  - first:
+      213: -1812047288372748923
+    second: game over_13
+  - first:
+      213: 6698152818452392507
+    second: game over_14
+  - first:
+      213: 5620081833998164963
+    second: game over_15
+  - first:
+      213: -7974830194621299620
+    second: game over_16
+  - first:
+      213: 8850177182044402120
+    second: game over_17
+  - first:
+      213: -3566615384588031019
+    second: game over_18
+  - first:
+      213: 4685243876704697301
+    second: game over_19
+  - first:
+      213: -1335451569454870400
+    second: game over_20
+  - first:
+      213: -7552060639811773533
+    second: game over_21
+  - first:
+      213: -7479107166424525683
+    second: game over_22
+  - first:
+      213: -2294926734548880008
+    second: game over_23
+  - first:
+      213: 2369988607403558201
+    second: game over_24
+  - first:
+      213: -8348749388146920516
+    second: game over_25
+  - first:
+      213: 6799693431540977498
+    second: game over_26
+  - first:
+      213: 7719892547393697990
+    second: game over_27
+  - first:
+      213: -7265879818827471733
+    second: game over_28
+  - first:
+      213: -8524006919339902265
+    second: game over_29
+  - first:
+      213: -7982800351866786086
+    second: game over_30
+  - first:
+      213: 5523839658036811625
+    second: game over_31
+  - first:
+      213: -8608521343429248385
+    second: game over_32
+  - first:
+      213: 5952956425247719232
+    second: game over_33
+  - first:
+      213: 4126529064009878375
+    second: game over_34
+  - first:
+      213: -4191733324972976888
+    second: game over_35
+  - first:
+      213: -2887977247431811997
+    second: game over_36
+  - first:
+      213: -6833037637874599775
+    second: game over_37
+  - first:
+      213: 5403714113572539998
+    second: game over_38
+  - first:
+      213: -2844538935930167554
+    second: game over_39
+  - first:
+      213: -636000000789622622
+    second: game over_40
+  - first:
+      213: -4326642182700467866
+    second: game over_41
+  - first:
+      213: -7676739641764231651
+    second: game over_42
+  - first:
+      213: -8942014119080977209
+    second: game over_43
+  - first:
+      213: -31228453473151785
+    second: game over_44
+  - first:
+      213: 1088573777502537357
+    second: game over_45
+  - first:
+      213: 773867407577543947
+    second: game over_46
+  - first:
+      213: -9004775312738164610
+    second: game over_47
+  - first:
+      213: -1559426804930684571
+    second: game over_48
+  - first:
+      213: 7834807112786795890
+    second: game over_49
+  - first:
+      213: -3779076493379686474
+    second: game over_50
+  - first:
+      213: 5244588247253030142
+    second: game over_51
+  - first:
+      213: -3873263889792107227
+    second: game over_52
+  - first:
+      213: 3598631108521032073
+    second: game over_53
+  - first:
+      213: -7401272831064876683
+    second: game over_54
+  - first:
+      213: -5735626232487113401
+    second: game over_55
+  - first:
+      213: 8181847740204846397
+    second: game over_56
+  - first:
+      213: -1132673013807988973
+    second: game over_57
+  - first:
+      213: 2100931166284788423
+    second: game over_58
+  - first:
+      213: 8712857468210214822
+    second: game over_59
+  - first:
+      213: -6094988938000695813
+    second: game over_60
+  - first:
+      213: -4191551785723886508
+    second: game over_61
+  - first:
+      213: -3212827382482080761
+    second: game over_62
+  - first:
+      213: 3386332173660681861
+    second: game over_63
+  - first:
+      213: 3819298448137705573
+    second: game over_64
+  - first:
+      213: -7736993172757298366
+    second: game over_65
+  - first:
+      213: -6665478573783362485
+    second: game over_66
+  - first:
+      213: -8495846128942293470
+    second: game over_67
+  - first:
+      213: -4577633876777504849
+    second: game over_68
+  - first:
+      213: 5898339108074869067
+    second: game over_69
+  - first:
+      213: -6992924995320245691
+    second: game over_70
+  - first:
+      213: -31403073393876281
+    second: game over_71
+  - first:
+      213: -5400489746807405473
+    second: game over_72
+  - first:
+      213: 74123334012494089
+    second: game over_73
+  - first:
+      213: -516713941850397821
+    second: game over_74
+  - first:
+      213: 2930080644471685371
+    second: game over_75
+  - first:
+      213: -299866063891232381
+    second: game over_76
+  - first:
+      213: -5499466466695850656
+    second: game over_77
+  - first:
+      213: -8902509786429763976
+    second: game over_78
+  - first:
+      213: -5033991717224175164
+    second: game over_79
+  - first:
+      213: 8493119478457975965
+    second: game over_80
+  - first:
+      213: -4453564993771212602
+    second: game over_81
+  - first:
+      213: -1226202344491732042
+    second: game over_82
+  - first:
+      213: -5153712258798671320
+    second: game over_83
+  - first:
+      213: 1765886931579455066
+    second: game over_84
+  - first:
+      213: 2256163127425749383
+    second: game over_85
+  - first:
+      213: -5297435868702329455
+    second: game over_86
+  - first:
+      213: 625170488874233173
+    second: game over_87
+  - first:
+      213: -8000634615228694099
+    second: game over_88
+  - first:
+      213: 7474065971275616354
+    second: game over_89
+  - first:
+      213: 5434164281991597645
+    second: game over_90
+  - first:
+      213: -1735719707699616479
+    second: game over_91
+  - first:
+      213: -7623111398384438591
+    second: game over_92
+  - first:
+      213: -5403746022107404139
+    second: game over_93
+  - first:
+      213: 7512874631185485622
+    second: game over_94
+  - first:
+      213: 5625783455576114430
+    second: game over_95
+  - first:
+      213: -8097902894700971424
+    second: game over_96
+  - first:
+      213: -6345709703728745195
+    second: game over_97
+  - first:
+      213: 157966693105213698
+    second: game over_98
+  - first:
+      213: 8990672230412784283
+    second: game over_99
+  - first:
+      213: -8582485948484612451
+    second: game over_100
+  - first:
+      213: -1243981979499403560
+    second: game over_101
+  - first:
+      213: -6679510257036694024
+    second: game over_102
+  - first:
+      213: 4313406085305881647
+    second: game over_103
+  - first:
+      213: -540859574681157659
+    second: game over_104
+  - first:
+      213: -7639505103882074918
+    second: game over_105
+  - first:
+      213: 426272870623392698
+    second: game over_106
+  - first:
+      213: 7971144229014231395
+    second: game over_107
+  - first:
+      213: 5799424997331024602
+    second: game over_108
+  - first:
+      213: -3410478586527882778
+    second: game over_109
+  - first:
+      213: 3926255486847361639
+    second: game over_110
+  - first:
+      213: -9044387948135737384
+    second: game over_111
+  - first:
+      213: -5764529777007610807
+    second: game over_112
+  - first:
+      213: 3014983913498310108
+    second: game over_113
+  - first:
+      213: 5254770450909067087
+    second: game over_114
+  - first:
+      213: -5283124632110172308
+    second: game over_115
+  - first:
+      213: 6858795132209431482
+    second: game over_116
+  - first:
+      213: 7089463505054614092
+    second: game over_117
+  - first:
+      213: 3459682201562364396
+    second: game over_118
+  - first:
+      213: 3726153787589742581
+    second: game over_119
+  - first:
+      213: -8597839723440176931
+    second: game over_120
+  - first:
+      213: 2844297295869204653
+    second: game over_121
+  - first:
+      213: -5743831559682194752
+    second: game over_122
+  - first:
+      213: 7826717251752036162
+    second: game over_123
+  - first:
+      213: -5138940371633457737
+    second: game over_124
+  - first:
+      213: 7234104903439327992
+    second: game over_125
+  - first:
+      213: -4038672525036827858
+    second: game over_126
+  - first:
+      213: -2651441043766420155
+    second: game over_127
+  - first:
+      213: 9021963430700057405
+    second: game over_128
+  - first:
+      213: -4528207497906610455
+    second: game over_129
+  - first:
+      213: -891877442432753002
+    second: game over_130
+  - first:
+      213: 970725933941598023
+    second: game over_131
+  - first:
+      213: -3821354386511455605
+    second: game over_132
+  - first:
+      213: -8571029088715778787
+    second: game over_133
+  - first:
+      213: -5476046837956919775
+    second: game over_134
+  - first:
+      213: -5424554461110195102
+    second: game over_135
+  - first:
+      213: -409125459177084118
+    second: game over_136
+  - first:
+      213: -6423907487168954888
+    second: game over_137
+  - first:
+      213: -3102863584994332549
+    second: game over_138
+  - first:
+      213: -1050010377604496163
+    second: game over_139
+  - first:
+      213: -6847868099895291973
+    second: game over_140
+  - first:
+      213: 3331475777868264028
+    second: game over_141
+  - first:
+      213: -8633480692417297511
+    second: game over_142
+  - first:
+      213: 143424321073005476
+    second: game over_143
+  - first:
+      213: 3583714262868416085
+    second: game over_144
+  - first:
+      213: -6230292414962404196
+    second: game over_145
+  - first:
+      213: -2261440591632631409
+    second: game over_146
+  - first:
+      213: -3178254168087788240
+    second: game over_147
+  - first:
+      213: -793039449264503953
+    second: game over_148
+  - first:
+      213: -1131676030692955171
+    second: game over_149
+  - first:
+      213: 8493754502394555020
+    second: game over_150
+  - first:
+      213: 3090131436287277746
+    second: game over_151
+  - first:
+      213: 6842548406623289640
+    second: game over_152
+  - first:
+      213: 5657451299654346139
+    second: game over_153
+  - first:
+      213: 5475290598947222430
+    second: game over_154
+  - first:
+      213: -7466302784570941918
+    second: game over_155
+  - first:
+      213: -7954184079920555969
+    second: game over_156
+  - first:
+      213: 6125586610832467389
+    second: game over_157
+  - first:
+      213: -5427471263458028892
+    second: game over_158
+  - first:
+      213: 4891455503293299093
+    second: game over_159
+  - first:
+      213: -4907972784894851814
+    second: game over_160
+  - first:
+      213: 4125075680723285211
+    second: game over_161
+  - first:
+      213: -4979048721460496998
+    second: game over_162
+  - first:
+      213: 7664257449808786181
+    second: game over_163
+  - first:
+      213: -1895001530561387060
+    second: game over_164
+  - first:
+      213: -7323487772545453513
+    second: game over_165
+  - first:
+      213: -7965311545103047646
+    second: game over_166
+  - first:
+      213: -733574490893558148
+    second: game over_167
+  - first:
+      213: -4478889213167440390
+    second: game over_168
+  - first:
+      213: 2184956078831895589
+    second: game over_169
+  - first:
+      213: -2811268899613255864
+    second: game over_170
+  - first:
+      213: -1194018984362965608
+    second: game over_171
+  - first:
+      213: -7422512354051242869
+    second: game over_172
+  - first:
+      213: -5522926243871618246
+    second: game over_173
+  - first:
+      213: 5937974721213174964
+    second: game over_174
+  - first:
+      213: -3931653313151147844
+    second: game over_175
+  - first:
+      213: 8698609992960346594
+    second: game over_176
+  - first:
+      213: -4198969977643304630
+    second: game over_177
+  - first:
+      213: 7136240041196778701
+    second: game over_178
+  - first:
+      213: -3865928514017096186
+    second: game over_179
+  - first:
+      213: -8499112059188857929
+    second: game over_180
+  - first:
+      213: 4009701457704233149
+    second: game over_181
+  - first:
+      213: 4690816207462635013
+    second: game over_182
+  - first:
+      213: -8664128191214770506
+    second: game over_183
+  - first:
+      213: -1292389826277883146
+    second: game over_184
+  - first:
+      213: 4730039437244476066
+    second: game over_185
+  - first:
+      213: -7080349113784772826
+    second: game over_186
+  - first:
+      213: -4179916480451007817
+    second: game over_187
+  - first:
+      213: 1679639533300460177
+    second: game over_188
+  - first:
+      213: 4870686906235224374
+    second: game over_189
+  - first:
+      213: -8010519266637983297
+    second: game over_190
+  - first:
+      213: -4599061288787538565
+    second: game over_191
+  - first:
+      213: -7445433533307726861
+    second: game over_192
+  - first:
+      213: 4997591968276419844
+    second: game over_193
+  - first:
+      213: -2567308526634901564
+    second: game over_194
+  - first:
+      213: 574289364376825205
+    second: game over_195
+  - first:
+      213: 5833912266975351375
+    second: game over_196
+  - first:
+      213: -7529980991716629222
+    second: game over_197
+  - first:
+      213: 7519145967577964236
+    second: game over_198
+  - first:
+      213: -6072960061007683790
+    second: game over_199
+  - first:
+      213: 2713470244307364251
+    second: game over_200
+  - first:
+      213: -949114183649386045
+    second: game over_201
+  - first:
+      213: 5855512510414696260
+    second: game over_202
+  - first:
+      213: -4196070282551062988
+    second: game over_203
+  - first:
+      213: -4779868355123300073
+    second: game over_204
+  - first:
+      213: -7620330204658719089
+    second: game over_205
+  - first:
+      213: 5496206456069519470
+    second: game over_206
+  - first:
+      213: 8956098622198961844
+    second: game over_207
+  - first:
+      213: 1407555791147046870
+    second: game over_208
+  - first:
+      213: 2100839017929302930
+    second: game over_209
+  - first:
+      213: -299347203650744986
+    second: game over_210
+  - first:
+      213: -8860521325949866631
+    second: game over_211
+  - first:
+      213: -5523214491623543441
+    second: game over_212
+  - first:
+      213: -5986272805028430082
+    second: game over_213
+  - first:
+      213: 5118142975260387147
+    second: game over_214
+  - first:
+      213: -6787586642784094901
+    second: game over_215
+  - first:
+      213: 4464383344500567971
+    second: game over_216
+  - first:
+      213: 1257878063501143864
+    second: game over_217
+  - first:
+      213: 2633564833354851185
+    second: game over_218
+  - first:
+      213: 5583877095511121975
+    second: game over_219
+  - first:
+      213: -4353430231996581495
+    second: game over_220
+  - first:
+      213: -2620601953330069410
+    second: game over_221
+  - first:
+      213: -2931601369029415974
+    second: game over_222
+  - first:
+      213: 6600400144415899486
+    second: game over_223
+  - first:
+      213: -6988633628653270976
+    second: game over_224
+  - first:
+      213: 2203181144223321075
+    second: game over_225
+  - first:
+      213: 2408863327552228531
+    second: game over_226
+  - first:
+      213: 6768341852237333312
+    second: game over_227
+  - first:
+      213: -1481297898280117113
+    second: game over_228
+  - first:
+      213: 891804365858930733
+    second: game over_229
+  - first:
+      213: 4396450304610607188
+    second: game over_230
+  - first:
+      213: 3668109997040554926
+    second: game over_231
+  - first:
+      213: -3652087934756625964
+    second: game over_232
+  - first:
+      213: 813478948356736034
+    second: game over_233
+  - first:
+      213: 8407838000901654868
+    second: game over_234
+  - first:
+      213: 5014548603520362458
+    second: game over_235
+  - first:
+      213: -27438118138047088
+    second: game over_236
+  - first:
+      213: -9061097243727674706
+    second: game over_237
+  - first:
+      213: -7832254039867102795
+    second: game over_238
+  - first:
+      213: 8334559293231231931
+    second: game over_239
+  - first:
+      213: 3824190448890708821
+    second: game over_240
+  - first:
+      213: -6139629626783282406
+    second: game over_241
+  - first:
+      213: -7208341471534911745
+    second: game over_242
+  - first:
+      213: -3832949334524117352
+    second: game over_243
+  - first:
+      213: -6402758199510435469
+    second: game over_244
+  - first:
+      213: 2563482548119514880
+    second: game over_245
+  - first:
+      213: 6474938024452575441
+    second: game over_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: game over_0
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 139
+        width: 1779
+        height: 471
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7808f4c035c69f7e0800000000000000
+      internalID: -1731233477802622841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e7363c0a344a8964bb23bebab910ffe7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2172.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      game over_0: -1731233477802622841
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

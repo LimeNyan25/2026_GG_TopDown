@@ -119,6 +119,135 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &236711866
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 236711868}
+  - component: {fileID: 236711867}
+  m_Layer: 0
+  m_Name: BGM
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &236711867
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 236711866}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 1373e5729aecfaf4083887442d2651ac, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.3
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &236711868
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 236711866}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.97061, y: -0.71235, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &485410975
 GameObject:
   m_ObjectHideFlags: 0
@@ -157,7 +286,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7199705072138568028, guid: a64e455a2f789d2468b5f37a83ad83e4, type: 3}
+  m_Sprite: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1896,96 +2025,96 @@ MonoBehaviour:
   lines:
   - speaker: 
     text: "\uC18C\uB9AC\uAC00 \uACE0\uC694\uD558\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: 
     text: ". . . \uBB38\uC774 \uC5F4\uB9AC\uB294 \uC18C\uB9AC\uAC00 \uB09C\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uB4E4\uC5B4\uC624\uC2ED\uC2DC\uC624. \uBB34\uC2A8 \uC77C\uB85C \uCC3E\uC544\uC624\uC168\uC2B5\uB2C8\uAE4C?"
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: ???
     text: "\u2026\uACE0\uD574\uC131\uC0AC\uB97C \uD558\uB7EC \uC628 \uAC83\uC740
       \uC544\uB2D9\uB2C8\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uADF8\uB807\uB2E4\uBA74 \uC5B4\uB5A4 \uC77C\uB85C \uC624\uC168\uC2B5\uB2C8\uAE4C?"
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: ??
     text: "\uBD80\uD0C1\uC744 \uB4DC\uB9AC\uACE0 \uC2F6\uC2B5\uB2C8\uB2E4. \uC800\uD0DD\uC5D0
       \uAC07\uD78C \uC0AC\uB78C\uB4E4\uC744 \uAD6C\uD574\uC8FC\uC138\uC694."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uC800\uD0DD\uC774\uB77C\uBA74\u2026 \uB9C8\uC744 \uC678\uACFD\uC5D0 \uC788\uB294
       \uADF8 \uC624\uB798\uB41C \uC800\uD0DD\uC744 \uB9D0\uC500\uD558\uC2DC\uB294
       \uAC81\uB2C8\uAE4C?"
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: ??
     text: "\uADF8\uB807\uC2B5\uB2C8\uB2E4. \uADF8\uACF3\uC5D0\uB294 \uC544\uC9C1
       \uB5A0\uB098\uC9C0 \uBABB\uD55C \uC0AC\uB78C\uB4E4\uC774 \uC788\uC2B5\uB2C8\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -2361929244336286096, guid: 9cc9bd2b8da7dd947bc221ae626f07e9, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uADF8\uACF3\uC5D0\uC11C \uBB34\uC2A8 \uC77C\uC774 \uC788\uC5C8\uB358
       \uAC81\uB2C8\uAE4C?"
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 756547871921642329, guid: 1e1cf2dafc3650f498452e8905ae6512, type: 3}
     portrait: {fileID: 0}
   - speaker: ??
     text: "\uC624\uB798\uC804\uBD80\uD130 \uB9CE\uC740 \uC77C\uC774 \uC788\uC5C8\uC2B5\uB2C8\uB2E4.
       \uADF8\uB9AC\uACE0 \uADF8 \uC77C\uB4E4\uC740 \uC544\uC9C1 \uB05D\uB098\uC9C0
       \uC54A\uC558\uC2B5\uB2C8\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 5209746296541968071, guid: 3ce2805f0985a9c499f079ebffd3289f, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uC9C1\uC811 \uB3C4\uC6C0\uC744 \uC694\uCCAD\uD560 \uC218\uBC16\uC5D0
       \uC5C6\uC744 \uB9CC\uD07C \uC2EC\uAC01\uD55C \uC0C1\uD669\uC774\uB77C\uB294
       \uB9D0\uC500\uC774\uAD70\uC694."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 756547871921642329, guid: 1e1cf2dafc3650f498452e8905ae6512, type: 3}
     portrait: {fileID: 0}
   - speaker: ??
     text: "\u2026\uC800\uB294 \uADF8\uACF3\uC744 \uBC97\uC5B4\uB0A0 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.
       \uD558\uC9C0\uB9CC \uB2E4\uB978 \uC774\uB4E4\uBCF4\uB2E4\uB294 \uC870\uAE08
       \uB354 \uC790\uC720\uB86D\uAC8C \uC6C0\uC9C1\uC77C \uC218 \uC788\uC2B5\uB2C8\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 5209746296541968071, guid: 3ce2805f0985a9c499f079ebffd3289f, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uB2F9\uC2E0\uC740 \uB300\uCCB4 \uB204\uAD6C\uC2ED\uB2C8\uAE4C? \uC5B4\uC9F8\uC11C
       \uADF8\uACF3\uC5D0\u2014"
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 756547871921642329, guid: 1e1cf2dafc3650f498452e8905ae6512, type: 3}
     portrait: {fileID: 0}
   - speaker: ??
     text: "\uBD80\uB514 \uADF8\uACF3\uC5D0 \uB0A8\uACA8\uC9C4 \uC0AC\uB78C\uB4E4\uC744
       \uC678\uBA74\uD558\uC9C0 \uB9D0\uC544 \uC8FC\uC138\uC694."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 5209746296541968071, guid: 3ce2805f0985a9c499f079ebffd3289f, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uC7A0\uC2DC\uB9CC\uC694. \uC544\uC9C1 \uBB3C\uC5B4\uBCFC \uAC83\uC774\u2014"
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 756547871921642329, guid: 1e1cf2dafc3650f498452e8905ae6512, type: 3}
     portrait: {fileID: 0}
   - speaker: 
     text: "\uBC29\uBB38\uC790\uB294 \uB354 \uC774\uC0C1 \uB300\uB2F5\uD558\uC9C0
       \uC54A\uB294\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 5209746296541968071, guid: 3ce2805f0985a9c499f079ebffd3289f, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\u2026\uC800\uD0DD\uC5D0 \uAC07\uD78C \uC0AC\uB78C\uB4E4, \uADF8\uB9AC\uACE0
       \uB05D\uB098\uC9C0 \uC54A\uC740 \uC77C\uC774\uB77C."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 5209746296541968071, guid: 3ce2805f0985a9c499f079ebffd3289f, type: 3}
     portrait: {fileID: 0}
   - speaker: 
     text: "\uC694\uD55C\uC740 \uC7A0\uC2DC \uC0DD\uAC01\uC5D0 \uC7A0\uAE34\uB2E4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: -1524359903804614722, guid: 598ac8ba0f881314f99c4059281b8c6e, type: 3}
     portrait: {fileID: 0}
   - speaker: "\uC694\uD55C"
     text: "\uC774 \uC77C\uC740 \uD63C\uC790 \uD310\uB2E8\uD560 \uC218 \uC5C6\uACA0\uAD70.
       \uC8FC\uAD50\uB2D8\uAED8 \uBCF4\uACE0\uB4DC\uB824\uC57C\uACA0\uC5B4."
-    playerPortrait: {fileID: 0}
+    playerPortrait: {fileID: 5209746296541968071, guid: 3ce2805f0985a9c499f079ebffd3289f, type: 3}
     portrait: {fileID: 0}
   choice1: 
   choice2: 
@@ -2349,3 +2478,4 @@ SceneRoots:
   - {fileID: 1556423633}
   - {fileID: 1397658386}
   - {fileID: 1654119197}
+  - {fileID: 236711868}

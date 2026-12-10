@@ -1,53 +1,53 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using TMPro;
+
 public class PlayerStats : MonoBehaviour
 {
-    public TMP_Text statText;
+    public GameObject uiCanvas;
     public GameObject gameOverPanel;
+
+    private bool isGameOver = false;
+
     void Start()
     {
         Time.timeScale = 1f;
-        Refresh();
+
+        // 게임 시작 시 패널 숨기기
+        gameOverPanel.SetActive(false);
     }
-    public void Refresh()
+
+    public void GameOver()
     {
-        string a = "체력 " + GameData.hp + " / " + GameData.maxHp;
-        string b = "\n공격력 " + GameData.attack;
-        statText.text = a + b + "\n물약 " + GameData.potions;
+        if (isGameOver) return;
+
+        isGameOver = true;
+
+        Debug.Log("게임오버 실행!");
+
+        // 인게임 UI 캔버스 끄기
+        uiCanvas.SetActive(false);
+
+        // 게임오버 패널 켜기
+        gameOverPanel.SetActive(true);
+
+        // 게임 정지
+        Time.timeScale = 0f;
+
+        Debug.Log("게임오버 패널 활성화 상태: " + gameOverPanel.activeInHierarchy);
     }
-    public void AddHp(int amount)
-    {
-        GameData.hp += amount;
-        if (GameData.hp > GameData.maxHp)
-        {
-            GameData.hp = GameData.maxHp;
-        }
-        Refresh();
-    }
-    public void AddAttack(int amount)
-    {
-        GameData.attack += amount;
-        Refresh();
-    }
-    public void AddPotion(int amount)
-    {
-        GameData.potions += amount;
-        Refresh();
-    }
-    public void Damage(int amount)
-    {
-        GameData.hp -= amount;
-        Refresh();
-        if (GameData.hp <= 0)
-        {
-            Time.timeScale = 0f;
-            gameOverPanel.SetActive(true);
-        }
-    }
+
     public void Restart()
     {
+        Time.timeScale = 1f;
         GameData.Reset();
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+    // [추가] 타이틀 씬으로 이동
+    public void GoToTitle()
+    {
+        Time.timeScale = 1f;
+        GameData.Reset();
+        SceneManager.LoadScene("Title");
     }
 }
