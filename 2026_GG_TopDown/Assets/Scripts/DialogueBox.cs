@@ -27,7 +27,7 @@ public class DialogueBox : MonoBehaviour
     private int index = 0;
     private bool choosing = false;
 
-    // [추가] 타자 효과 설정
+    // 타자 효과 설정
     [Header("타자 효과 설정")]
     public float typingSpeed = 0.04f;
     private Coroutine typingCoroutine;
@@ -37,7 +37,6 @@ public class DialogueBox : MonoBehaviour
     {
         Keyboard kb = Keyboard.current;
 
-        // 키보드 연결 확인
         if (kb == null) return;
 
         if (choosing)
@@ -73,7 +72,7 @@ public class DialogueBox : MonoBehaviour
     {
         nameText.text = current.lines[index].speaker;
 
-        // [추가] 대사 타자 효과 시작
+        // 타자 효과 시작
         bodyText.text = "";
 
         if (typingCoroutine != null)
@@ -83,8 +82,16 @@ public class DialogueBox : MonoBehaviour
             TypeText(current.lines[index].text)
         );
 
-        // 초상화 표시
-        portraitImage.sprite = current.lines[index].portrait;
+        // [수정] 초상화가 있으면 표시, 없으면 숨기기
+        if (current.lines[index].portrait != null)
+        {
+            portraitImage.sprite = current.lines[index].portrait;
+            portraitImage.gameObject.SetActive(true);
+        }
+        else
+        {
+            portraitImage.gameObject.SetActive(false);
+        }
 
         bool last = index == current.lines.Length - 1;
 
@@ -94,7 +101,7 @@ public class DialogueBox : MonoBehaviour
         }
     }
 
-    // [추가] 한 글자씩 대사 출력
+    // 한 글자씩 대사 출력
     IEnumerator TypeText(string text)
     {
         isTyping = true;
@@ -112,7 +119,7 @@ public class DialogueBox : MonoBehaviour
 
     void Next()
     {
-        // [추가] 대사가 출력 중이라면 남은 대사 즉시 표시
+        // 타자 효과 도중 E를 누르면 전체 대사 표시
         if (isTyping)
         {
             if (typingCoroutine != null)
@@ -134,12 +141,10 @@ public class DialogueBox : MonoBehaviour
         }
         else
         {
-            // 대화가 끝난 Talk 저장
             Talk endedTalk = current;
 
             Close();
 
-            // 대화 종료 이벤트 실행
             endedTalk.onDialogueEnd.Invoke();
         }
     }
@@ -168,7 +173,7 @@ public class DialogueBox : MonoBehaviour
 
     void Close()
     {
-        // [추가] 대화 종료 시 타자 효과 정지
+        // 대화 종료 시 타자 효과 정지
         if (typingCoroutine != null)
         {
             StopCoroutine(typingCoroutine);

@@ -6,8 +6,11 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/Title.unity
+    guid: da5d6bdb912d2884e8bb92eb50652309
+  - enabled: 1
+    path: Assets/Scenes/Prolog.unity
+    guid: dbbc29cb2059b3a449f14b881ad83510
   - enabled: 1
     path: Assets/Scenes/1.unity
     guid: 7fa45910d74996548acc53e524d6dcbe
@@ -18,26 +21,17 @@ EditorBuildSettings:
     path: Assets/Scenes/2.unity
     guid: 9e1005cc9ef15194aa9233b63c18515b
   - enabled: 1
-    path: Assets/Scenes/SamplePrologue.unity
-    guid: 514428bedc2001447accc1f59e794884
+    path: Assets/Scenes/CutScenes2.unity
+    guid: a4d61740e9e05114b85d606e131636d4
   - enabled: 1
-    path: Assets/Scenes/Title.unity
-    guid: da5d6bdb912d2884e8bb92eb50652309
+    path: Assets/Scenes/3.unity
+    guid: 43a34bf9af468e5419060b11917d4580
   - enabled: 1
     path: Assets/Scenes/4.unity
     guid: a15b0a2ea182e9b4eab8e3444f121fb7
   - enabled: 1
     path: Assets/Scenes/5.unity
     guid: d151ea7ab5c978445a0f5f30941a7f8f
-  - enabled: 1
-    path: Assets/Scenes/3.unity
-    guid: 43a34bf9af468e5419060b11917d4580
-  - enabled: 1
-    path: Assets/Scenes/CutScenes2.unity
-    guid: a4d61740e9e05114b85d606e131636d4
-  - enabled: 1
-    path: Assets/Scenes/Prolog.unity
-    guid: dbbc29cb2059b3a449f14b881ad83510
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
